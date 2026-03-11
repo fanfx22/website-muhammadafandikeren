@@ -1,0 +1,29 @@
+// loader
+
+window.onload = function(){
+
+setTimeout(function(){
+
+document.getElementById("loader").style.display="none";
+
+},3000);
+
+}
+
+// particles
+
+particlesJS("particles-js", {
+
+particles:{
+
+number:{value:80},
+
+size:{value:3},
+
+move:{speed:1},
+
+line_linked:{enable:false}
+
+}
+
+});
